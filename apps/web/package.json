@@ -12,7 +12,7 @@
   "dependencies": {
     "@copilotkit/react-core": "^1.51.4",
     "@copilotkit/react-ui": "^1.51.4",
-    "react": "^19.0.0",
+    "react": "^19.2.5",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
