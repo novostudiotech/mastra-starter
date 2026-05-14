@@ -76,7 +76,7 @@
     "dotenv": "^17.2.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.3.14",
+    "@biomejs/biome": "^2.4.15",
     "@commitlint/cli": "^20.4.1",
     "@commitlint/config-conventional": "^20.4.1",
     "@nestjs/cli": "^11.0.16",
